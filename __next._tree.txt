@@ -1,0 +1,5 @@
+:HL["/propozice-manitec-next/_next/static/chunks/0-ng2rt-r-2vk.css","style"]
+:HL["/propozice-manitec-next/images/voziky.png","image"]
+:HL["/propozice-manitec-next/images/skladova.png","image"]
+:HL["/propozice-manitec-next/images/zemedelska.png","image"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"QCM6ruvRPTVwfnUCsX80W"}
